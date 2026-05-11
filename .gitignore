@@ -1,0 +1,15 @@
+.dart_tool/
+.pub/
+build/
+*.lock
+*.iml
+.gradle/
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+*.log
+*.hprof
+*.tmp
